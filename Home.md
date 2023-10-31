@@ -10,8 +10,13 @@ But if he fails to complete the mission, he will remain banished on earth with m
 
 ```````````# Basic requirements for the development of Game:```````````
  we used the Object-Oriented Programming language of  Python
+![image](https://github.com/UAkh9/TheGame/assets/148070515/6ca4b192-6c00-418e-9c49-6c92e95669de)
+
  we used a framework which operated with PyGame
+![image](https://github.com/UAkh9/TheGame/assets/148070515/19122fd9-8a9f-4185-bc17-cbfe6c75cd00)
+
  This will be a 2D game with one level
+
  Anaconda Navigator which allowed us to gain access to visual studio coding
 ````````````````````Character attributes````````````````````
 Health/energy- Player will need to collect hearts to improve their health
@@ -26,7 +31,10 @@ communication and collaboration was made easier with the aid of GitHub repositor
 ```````### Challenges faced during the development process```````
 we initially had issues with making our laptops compatible with python and pygame- we used package managers like pip which helped us install the required software .Pip is important because it allows us to  manage Python packages and  the required dependencies without having to leaving visual studio code. 
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/749bb377-e96e-4c11-8965-e912371f7449)- this is an example of pip in progress. I used it to install pygame.
-we also had an issue with adding and uploading images in visual studio coding.  Everytime we tried to run the code, we received a Nofilefound error message- this was because visual studio coding was failing to locate the used images. we spent a couple of days dealing with this problem but with  aid from online tutorials, we managed to overcome this challenge and load images to our code.
+we also had an issue with adding and uploading images in visual studio coding.  Everytime we tried to run the code, we received a Nofilefound error message- this was because visual studio coding was failing to locate the used images. we spent a couple of days dealing with this problem but with  aid from online tutorials, 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/f391fd55-90ae-46ca-aeb0-dd23e735c119)
+
+we managed to overcome this challenge and load images to our code.
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/968bfab1-9810-4097-99b9-2087d79b8e99)
 
 

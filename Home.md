@@ -23,6 +23,8 @@ Health/energy- Player will need to collect hearts to improve their health
 magic-player will gain wings to help them return to heaven
 Coins- Player will be able to collect coins as a reward
 character name- Micheal
+![image](https://github.com/UAkh9/TheGame/assets/148070515/a204394f-4317-4643-8143-e3efb33d4ada)
+
 ``````````````### Tasks that were achieved easily``````````````
 we managed to form our 4 member group easily as we knew each other from last year
 we also formed a game concept within a couple of hours with a basic design

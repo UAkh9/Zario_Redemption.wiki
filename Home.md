@@ -27,6 +27,8 @@ character name- Micheal
 we managed to form our 4 member group easily as we knew each other from last year
 we also formed a game concept within a couple of hours with a basic design
 communication and collaboration was made easier with the aid of GitHub repository. 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/feb447b3-20cd-4065-a46b-ed6e158aa70e)
+
 
 ```````### Challenges faced during the development process```````
 we initially had issues with making our laptops compatible with python and pygame- we used package managers like pip which helped us install the required software .Pip is important because it allows us to  manage Python packages and  the required dependencies without having to leaving visual studio code. 

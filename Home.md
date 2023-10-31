@@ -28,6 +28,9 @@ character name- Micheal
 ``````````````### Tasks that were achieved easily``````````````
 we managed to form our 4 member group easily as we knew each other from last year
 we also formed a game concept within a couple of hours with a basic design
+we also managed to design a basic map without an issues
+![image](https://github.com/UAkh9/TheGame/assets/148070515/1552b675-8941-43c2-b8d2-fc7092ff5183)
+
 communication and collaboration was made easier with the aid of GitHub repository. 
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/feb447b3-20cd-4065-a46b-ed6e158aa70e)
 

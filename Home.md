@@ -18,6 +18,8 @@ But if he fails to complete the mission, he will remain banished on earth with m
  This will be a 2D game with one level
 
  Anaconda Navigator which allowed us to gain access to visual studio coding
+![image](https://github.com/UAkh9/TheGame/assets/148070515/b54ec86d-5e07-455a-9684-5ec169876f35)
+
 ````````````````````Character attributes````````````````````
 Health/energy- Player will need to collect hearts to improve their health
 magic-player will gain wings to help them return to heaven

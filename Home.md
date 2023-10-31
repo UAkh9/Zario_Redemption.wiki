@@ -20,6 +20,10 @@ But if he fails to complete the mission, he will remain banished on earth with m
  Anaconda Navigator which allowed us to gain access to visual studio coding
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/b54ec86d-5e07-455a-9684-5ec169876f35)
 
+we used GitHub Repositories to help us record and share our work progress together. we formed a group name and cloned a link vary visual studio coding 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/a23ec679-8631-4170-a790-2e7e0bad80b2)
+
+
 ````````````````````Character attributes````````````````````
 Health/energy- Player will need to collect hearts to improve their health
 magic-player will gain wings to help them return to heaven

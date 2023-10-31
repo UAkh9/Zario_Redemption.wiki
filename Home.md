@@ -50,8 +50,18 @@ we managed to overcome this challenge and load images to our code.
 Another challenge that we faced was adding an obstacle collision mechanism to our code. The character was running through instead of colliding with the obstacles.
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/603c35ee-635e-4dea-a961-beb9b032b202)
 
+``````````````### Code Examples used during game development``````````````
 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/de0c7c76-fe3b-4842-b728-73635e3c981d)
+in this code example, we managed to create the  following -screen settings
+                                                          -sprite position and state
+                                                          -Game loop
 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/b38372d6-c70e-4e79-ad49-9265613bf947)
+in this example, we managed to create coins for the game
+
+![image](https://github.com/UAkh9/TheGame/assets/148070515/3b1a75cb-9336-4bc8-9057-93ba3cf3d0d5)
+in this example, we managed to create hearts for the game
 
 
 

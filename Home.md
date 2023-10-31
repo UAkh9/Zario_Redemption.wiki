@@ -24,7 +24,14 @@ we also formed a game concept within a couple of hours with a basic design
 communication and collaboration was made easier with the aid of GitHub repository. 
 
 ```````### Challenges faced during the development process```````
-we initially had issues with making our laptops compatible with python and pygame- we used 
+we initially had issues with making our laptops compatible with python and pygame- we used package managers like pip which helped us install the required software .Pip is important because it allows us to  manage Python packages and  the required dependencies without having to leaving visual studio code. 
+![image](https://github.com/UAkh9/TheGame/assets/148070515/749bb377-e96e-4c11-8965-e912371f7449)- this is an example of pip in progress. I used it to install pygame.
+we also had an issue with adding and uploading images in visual studio coding.  Everytime we tried to run the code, we received a Nofilefound error message- this was because visual studio coding was failing to locate the used images. we spent a couple of days dealing with this problem but with  aid from online tutorials, we managed to overcome this challenge and load images to our code.
+Another challenge that we faced was adding an obstacle collision mechanism to our code. The character was running through instead of colliding with the obstacles.
+
+
+
+
 
 
  

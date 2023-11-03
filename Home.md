@@ -40,6 +40,9 @@ we also had an issue with adding and uploading images in visual studio coding.  
 
 we managed to overcome this challenge and load images to our code.
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/968bfab1-9810-4097-99b9-2087d79b8e99)
+ 
+Another challenge we faced was importing coins to Main.py file.
+![Screenshot 2023-11-03 140759](https://github.com/UAkh9/Zario_Redemption/assets/123252825/6b676a56-fe6a-4c4d-9509-24f1e652e8e1)
 
 
 Another challenge that we faced was adding an obstacle collision mechanism to our code. The character was running through instead of colliding with the obstacles.

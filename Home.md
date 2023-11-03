@@ -44,7 +44,7 @@ we managed to overcome this challenge and load images to our code.
 Another challenge we faced was importing coins to Main.py file.
 ![Screenshot 2023-11-03 140759](https://github.com/UAkh9/Zario_Redemption/assets/123252825/6b676a56-fe6a-4c4d-9509-24f1e652e8e1)
 
-We managed to display the collectibles in the main.py file.
+We managed to display the collectibles in the main.py file by using the import code.
 ![Screenshot 2023-11-03 135903](https://github.com/UAkh9/Zario_Redemption/assets/123252825/b8d7b41a-0c29-4ebc-a114-3d6ea5c15e79)
 
 

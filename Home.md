@@ -52,14 +52,14 @@ Another challenge that we faced was adding an obstacle collision mechanism to ou
 in this code example, we managed to create the  following -screen settings
            
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/3cbafd7e-c24a-48a5-9c5d-e2751353a59f)
-                                               -sprite position and state
+                                               -
                                                           -Game loop
 
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/b38372d6-c70e-4e79-ad49-9265613bf947)
-in this example, we managed to create coins for the game
+
 
 ![image](https://github.com/UAkh9/TheGame/assets/148070515/3b1a75cb-9336-4bc8-9057-93ba3cf3d0d5)
-in this example, we managed to create hearts for the game
+
 
 
 

@@ -1,6 +1,6 @@
 
  - Zario's Redemption game 
- ````````````````**Assignment task**````````````````
+
 • we are required as a group to Collaborate and develop a game in a language and framework of our choice.
 • We will also create a Document showing the development stages of the game.  complete this task, we will need to make regular commits vary GitHub repository. 
 •And finally we will Present the game "Zario's Redemption" with a  live demonstration of the game. 
